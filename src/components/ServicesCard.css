@@ -1,0 +1,30 @@
+.servcard {
+    padding: 2rem;
+    width: 30%;
+    color: hsl(229, 23%, 23%);
+    font-family: "Urbanist", sans-serif;
+    text-align: center;
+    margin-bottom: 2rem; /* Added margin for spacing */
+  }
+  
+  .servcard .img {
+    width: 100%;
+    height: 200px; /* Example height for image container */
+    overflow: hidden;
+    border-radius: 10px; /* Rounded corners for image */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Box shadow for card */
+  }
+  
+  .servcard .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensure image covers the entire container */
+    border-radius: 10px; /* Rounded corners for image */
+  }
+  
+  .servcard .serv-name {
+    color: rgb(0, 0, 12);
+    font-weight: 800;
+    font-size: 1.3rem;
+    margin-top: 1rem;
+  }

@@ -1,0 +1,28 @@
+.training-cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .training-card {
+    background: #f7fbe2;
+    border: 2px solid #282626;
+    padding: 20px;
+    margin: 10px;
+    width: 250px;
+    text-align: left;
+
+  }
+  
+
+  .btn-enroll {
+    background-color:  rgb(35, 78, 197);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+  }
+  .Internship{  
+    background-color: antiquewhite;
+ }
+  
